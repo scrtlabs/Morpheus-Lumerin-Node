@@ -95,7 +95,7 @@
     "tar-stream": "^3.1.7",
     "universal-analytics": "^0.5.3",
     "web3-utils": "1.10.4",
-    "yauzl": "^3.2.0",
+    "yauzl": "^3.2.1",
     "zxcvbn3": "^0.1.1"
   },
   "devDependencies": {
